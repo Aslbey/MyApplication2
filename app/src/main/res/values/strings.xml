@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="todo">TODO</string>
+    <string name="dastavka">TODO</string>
+    <string name="avtobus">avtobus</string>
+    <string name="gruzovoy">TODO</string>
+    <string name="lekovoy">TODO</string>
+    <string name="mejgorod">TODO</string>
+    <string name="taksopark">TODO</string>
+    <string name="trezvoyvod">TODO</string>
+    <string name="arendaavto">TODO</string>
+    <string name="legovie">Лековые</string>
+    <string name="gruzovie">Грузовые</string>
+    <string name="dastavkaa">Даставка</string>
+    <string name="arendaavtomobil">Аренда авто</string>
+    <string name="gorod">Меж.город</string>
+    <string name="takso">Таксопарк</string>
+    <string name="avtobussd">Автобус</string>
+    <string name="voditel">Трезвый водитель</string>
+</resources>
